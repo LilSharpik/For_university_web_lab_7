@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plantify Garden</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="web_lab_7_2.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#" aria-label="Plantify Garden, на главную">
+      <img src="img/logo.png" alt="Plantify">
+      <span>Garden</span>
+    </a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Открыть меню">
+    <label for="menu-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
+
+    <nav class="nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="#">Магазин</a></li>
+        <li><a href="#">Удобрение</a></li>
+        <li><a href="#">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <ul class="actions">
+      <li><a href="#" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></a></li>
+      <li><a href="#" aria-label="Профиль"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2z"/></svg></a></li>
+      <li><a href="#" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l3-9H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></a></li>
+    </ul>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <h1>Счастье расцветает изнутри</h1>
+      <p>У нас вы найдёте любой букет, который понравится вашим близким и друзьям</p>
+      <a class="button" href="#">Покупай сейчас</a>
+    </section>
+
+    <section class="gallery" aria-label="Подборки растений">
+      <article class="card">
+        <img src="img/pothos.jpg" alt="Комнатное растение в белом горшке">
+        <h2 class="tag">Новый</h2>
+      </article>
+      <article class="card">
+        <img src="img/cactus.jpg" alt="Цветущий кактус в белой чашке">
+        <h2 class="tag">Популярные</h2>
+      </article>
+      <article class="card card--featured">
+        <img src="img/tulips.jpg" alt="Букет сиреневых тюльпанов в кувшине">
+        <h2 class="tag">Рекомендуемые</h2>
+        <div class="card__info">
+          <h3>Цветок антуриума</h3>
+          <a href="#">Подробнее</a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
